@@ -7,9 +7,18 @@ const FORMSPREE_ID = "";                              // optional: e.g. "xyzabcd
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".site-nav");
 if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
+  const setMenu = (open) => {
+    nav.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "Close" : "Menu";
+  };
+  toggle.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); toggle.focus(); }
+  });
+  document.addEventListener("click", (e) => {
+    if (nav.classList.contains("open") && !nav.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
   });
 }
 
@@ -62,6 +71,8 @@ if (gallery && window.PHOTOS) {
     bImg.alt = p.alt || "";
     bCap.textContent = p.caption || "";
     bCap.hidden = !p.caption;
+    // load the neighbours now so swiping doesn't show a blank frame
+    [cur + 1, cur - 1].forEach((j) => { new Image().src = photos[(j + photos.length) % photos.length].src; });
   }
   function openBox(i) {
     lastFocus = document.activeElement;
@@ -84,6 +95,13 @@ if (gallery && window.PHOTOS) {
     if (e.key === "Escape") closeBox();
     if (e.key === "ArrowLeft") show(cur - 1);
     if (e.key === "ArrowRight") show(cur + 1);
+    if (e.key === "Tab") {
+      // keep keyboard focus inside the viewer
+      const btns = [...box.querySelectorAll("button")];
+      const i = btns.indexOf(document.activeElement);
+      e.preventDefault();
+      btns[(i + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
+    }
   });
   let x0 = null;
   box.addEventListener("touchstart", (e) => (x0 = e.touches[0].clientX), { passive: true });
