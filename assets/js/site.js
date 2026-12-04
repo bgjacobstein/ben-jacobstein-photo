@@ -1,5 +1,5 @@
 /* ---------- SETTINGS: change these two lines ---------- */
-const CONTACT_EMAIL = "your-email@example.com";      // where inquiries go
+const CONTACT_EMAIL = "bgjacobstein@gmail.com";      // where inquiries go
 const FORMSPREE_ID = "";                              // optional: e.g. "xyzabcde" from formspree.io; leave "" to use email instead
 /* ------------------------------------------------------ */
 
