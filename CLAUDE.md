@@ -1,6 +1,6 @@
 # Ben Jacobstein Photography: project rules for Claude Code
 
-Read HANDOFF.md first in any new session. It holds the full context, the current state, and the task list.
+Read HANDOFF.md first in any new session if it exists. It holds the full context, the current state, and the task list. It is a local-only file (listed in .gitignore, never pushed to GitHub), so it may not exist on other machines or in a fresh clone.
 
 ## What this is
 Ben Jacobstein's freelance photography portfolio: sports, portraits and graduation, and events, based in Athens and Atlanta, GA.
