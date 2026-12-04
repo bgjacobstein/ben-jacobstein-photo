@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Shoot | Ben Jacobstein Photography</title>
+<meta name="description" content="Check availability and request a quote for sports, graduation, portrait or event photography in Athens and Atlanta, GA.">
+<meta property="og:title" content="Book a Shoot | Ben Jacobstein Photography">
+<meta property="og:description" content="Check availability and request a quote for sports, graduation, portrait or event photography in Athens and Atlanta, GA.">
+<meta property="og:image" content="assets/img/site/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Ben Jacobstein<span>.</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul><li><a href="sports.html">Sports</a></li><li><a href="portraits.html">Portraits &amp; grad</a></li><li><a href="events.html">Events</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a class="nav-cta" href="contact.html" aria-current="page">Book a shoot</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head wrap"><h1>Book a shoot</h1></section>
+<section class="wrap contact">
+  <div>
+    <p class="lede">Tell me about your shoot and I'll reply with availability and a quote, usually within two days.</p>
+    <p class="direct muted">Prefer email? Write to <a data-email href="#"></a>.</p>
+    <p class="direct muted">You can also message me on <a href="https://www.instagram.com/ben.jacobstein.photo/" target="_blank" rel="noopener">Instagram</a>.</p>
+  </div>
+  <form id="inquiry">
+    <div class="row">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="row">
+      <label>Type of shoot
+        <select name="type" required>
+          <option value="">Choose one</option>
+          <option>Sports</option><option>Graduation</option><option>Headshots or portraits</option>
+          <option>Event</option><option>Editorial or other</option>
+        </select>
+      </label>
+      <label>Date<input name="date" type="date"></label>
+    </div>
+    <label>Location<input name="location" placeholder="For example, North Campus, Athens"></label>
+    <label>Details<textarea name="details" placeholder="How many people, how long, and anything else I should know"></textarea></label>
+    <div><button class="btn" type="submit">Send inquiry</button></div>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p style="margin:0">&copy; <span data-year></span> Benjamin Jacobstein. Sports, portrait and event photography in Athens and Atlanta, Georgia.</p>
+    <ul>
+      <li><a href="https://www.instagram.com/ben.jacobstein.photo/" rel="me noopener" target="_blank">Instagram</a></li>
+      <li><a data-email href="#"></a></li>
+    </ul>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
