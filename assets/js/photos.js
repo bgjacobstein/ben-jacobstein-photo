@@ -34,7 +34,6 @@ window.PHOTOS = {
     { src: "assets/img/portraits/04.jpg", alt: "Headshot of a smiling man with curly hair and glasses, arms crossed, in front of white dogwood blooms", caption: "Headshot, 2026" },
     { src: "assets/img/portraits/05.jpg", alt: "Graduate in a white dress and red stole raises her cap and kicks up one heel before a brick archway and lantern", caption: "Graduation, 2026" },
     { src: "assets/img/portraits/06.jpg", alt: "Laughing graduate in a shirt and tie lifts his cap as colorful confetti falls around him", caption: "Graduation, 2025" },
-    { src: "assets/img/portraits/07.jpg", alt: "Woman in a cream knit dress and white boots perches on rocks at the edge of a lake", caption: "Portrait, 2026" },
     { src: "assets/img/portraits/08.jpg", alt: "Headshot of a smiling man in a dark suit and striped tie with arms crossed", caption: "Headshot, 2026" },
     { src: "assets/img/portraits/09.jpg", alt: "Graduate kicks one leg out and holds her cap high beneath a black iron arch", caption: "Graduation, 2026" },
     { src: "assets/img/portraits/10.jpg", alt: "Man in a blue shirt stands with hands on hips in front of shelves of eyeglasses in his shop", caption: "Environmental portrait, 2026" },
