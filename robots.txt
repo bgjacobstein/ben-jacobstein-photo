@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://benjacobstein.com/sitemap.xml
+Sitemap: https://bgjacobstein.github.io/ben-jacobstein-photo/sitemap.xml
