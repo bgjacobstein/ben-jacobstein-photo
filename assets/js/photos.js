@@ -15,6 +15,7 @@ window.PHOTOS = {
     { src: "assets/img/sports/03.jpg", alt: "Georgia guard #5 soars toward the rim with the ball as an Auburn defender reaches up", caption: "Men's basketball vs Auburn, 2026" },
     { src: "assets/img/sports/04.jpg", alt: "Georgia player #14 dives forward with the football just above the turf", caption: "Sugar Bowl, New Orleans, 2026" },
     { src: "assets/img/sports/05.jpg", alt: "Georgia guard #1 rises for a jump shot, the ball high above him against a dark arena", caption: "Men's basketball vs Oklahoma, 2025" },
+    { src: "assets/img/sports/16.jpg", alt: "Fighter in white gloves roars in celebration beside the top of the cage", caption: "Classic City Showdown, 2026" },
     { src: "assets/img/sports/06.jpg", alt: "Georgia receiver leaps for a contested catch over a Georgia Tech defender", caption: "Georgia vs Georgia Tech, Atlanta, 2025" },
     { src: "assets/img/sports/07.jpg", alt: "Overhead view of Georgia and Tennessee players spread across the SEC logo at center court", caption: "Women's basketball vs Tennessee, 2026" },
     { src: "assets/img/sports/08.jpg", alt: "Georgia soccer player #6 winds up to strike the ball, one arm raised for balance", caption: "Soccer vs Milwaukee, 2026" },
