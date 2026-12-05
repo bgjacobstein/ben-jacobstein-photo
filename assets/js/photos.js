@@ -49,14 +49,27 @@ window.PHOTOS = {
     { src: "assets/img/portraits/20.jpg", alt: "Graduate raises his cap on a walkway overlooking a stadium field", caption: "Graduation, 2025" }
   ],
   events: [
-    { src: "assets/img/events/01.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/02.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/03.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/04.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/05.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/06.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/07.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/08.jpg", alt: "Placeholder event photo", caption: "" },
-    { src: "assets/img/events/09.jpg", alt: "Placeholder event photo", caption: "" }
+    { src: "assets/img/events/01.jpg", alt: "Bride and groom hold hands as the bride spins on a wooded lakeside path", caption: "Wedding, 2026" },
+    { src: "assets/img/events/02.jpg", alt: "Guitarist in a white T-shirt plays on an outdoor stage under purple lights", caption: "Homecoming concert, 2026" },
+    { src: "assets/img/events/03.jpg", alt: "Graduate in cap and gown raises a fist and cheers among classmates", caption: "Commencement, 2026" },
+    { src: "assets/img/events/04.jpg", alt: "Dance team performs in a line on a theater stage beside a Greek Grind screen", caption: "Greek Grind, 2026" },
+    { src: "assets/img/events/05.jpg", alt: "Bride and groom stand face to face beneath her lace veil", caption: "Wedding, 2026" },
+    { src: "assets/img/events/06.jpg", alt: "Red fireworks burst over a stadium stage as a crowd watches at night", caption: "Commencement, 2026" },
+    { src: "assets/img/events/07.jpg", alt: "Two friends smile arm in arm in front of a lit ferris wheel at night", caption: "Homecoming carnival, 2026" },
+    { src: "assets/img/events/08.jpg", alt: "Two players in sports wheelchairs reach for a basketball on an indoor court", caption: "BeWell Week, 2025" },
+    { src: "assets/img/events/09.jpg", alt: "Singer with a guitar belts into a microphone under blue and orange stage light", caption: "Concert, 2026" },
+    { src: "assets/img/events/10.jpg", alt: "Black and white photo of a smiling man embracing a bride in her veil", caption: "Wedding, 2026" },
+    { src: "assets/img/events/11.jpg", alt: "Water splashes around a participant dropping into a dunk tank", caption: "BeWell Week, 2025" },
+    { src: "assets/img/events/12.jpg", alt: "Band plays on an outdoor stage under bright lights at night", caption: "Homecoming concert, 2026" },
+    { src: "assets/img/events/13.jpg", alt: "Group of graduates in red stoles wave and pose inside a packed stadium", caption: "Commencement, 2026" },
+    { src: "assets/img/events/14.jpg", alt: "Dancer dips a partner on a stage with purple curtains at the 40 Watt Club", caption: "Line dancing at the 40 Watt, 2025" },
+    { src: "assets/img/events/15.jpg", alt: "Spectator shakes a pom-pom and shouts while cheering", caption: "Swim meet event, 2024" },
+    { src: "assets/img/events/16.jpg", alt: "Bride walks down the aisle on the arm of a man in a dark suit as guests stand", caption: "Wedding, 2026" },
+    { src: "assets/img/events/17.jpg", alt: "Group wearing headphones huddles together at a silent disco", caption: "Silent disco, 2026" },
+    { src: "assets/img/events/18.jpg", alt: "Two friends pose with a large stuffed husky at a carnival at night", caption: "Homecoming carnival, 2025" },
+    { src: "assets/img/events/19.jpg", alt: "Performer in a white wrapped costume stretches both arms out on stage with the cast behind", caption: "Rocky Horror performance, 2024" },
+    { src: "assets/img/events/20.jpg", alt: "Speaker laughs into a hand while seated in a red chair during a talk", caption: "Guest talk, 2026" },
+    { src: "assets/img/events/21.jpg", alt: "Black and white photo of newlyweds kissing in a dip as guests cheer around them", caption: "Wedding, 2026" },
+    { src: "assets/img/events/22.jpg", alt: "Singer in sunglasses performs into a microphone outdoors in front of green shrubs", caption: "Porchfest, 2026" }
   ]
 };
