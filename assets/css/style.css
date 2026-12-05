@@ -138,7 +138,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
   padding: .55rem .1rem .7rem; color: var(--amber); font-size: var(--s-1); letter-spacing: .04em;
 }
 .rebate strong { font-family: var(--display); font-weight: 800; font-size: var(--s2); color: var(--bone); letter-spacing: .01em; }
-@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame img { aspect-ratio: 3 / 2; } }
+@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame img { aspect-ratio: 3 / 2; } .frame img[src$="cover-portraits.jpg"] { object-position: 50% 20%; } }
 
 /* credential band */
 .credential { background: var(--slate); }
