@@ -3,7 +3,7 @@
 Read HANDOFF.md first in any new session if it exists. It holds the full context, the current state, and the task list. It is a local-only file (listed in .gitignore, never pushed to GitHub), so it may not exist on other machines or in a fresh clone.
 
 ## What this is
-Ben Jacobstein's freelance photography portfolio: sports, portraits and graduation, and events, based in Athens and Atlanta, GA.
+Ben Jacobstein's freelance photography portfolio: sports, news, portraits and graduation, weddings, and events, based in Athens and Atlanta, GA.
 The site is static HTML, CSS and vanilla JS with no build step, hosted on GitHub Pages. Keep it that way unless Ben asks for a framework.
 Audience: people hiring a photographer (athletes and teams, grads, event hosts, editors).
 Its job: show the work fast, then get them to the "Book a shoot" form.

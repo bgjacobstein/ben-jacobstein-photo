@@ -4,7 +4,7 @@ Static portfolio site: plain HTML, CSS and a little JavaScript, no build step. I
 
 ## Pages
 - `index.html`: home (hero photo, gallery picker, credentials, inquiry prompt)
-- `sports.html`, `portraits.html`, `events.html`: galleries with a full-screen viewer (arrow keys and swipe work)
+- `sports.html`, `news.html`, `portraits.html`, `weddings.html`, `events.html`: galleries with a full-screen viewer (arrow keys and swipe work)
 - `services.html`: what's included for each kind of shoot, plus how booking works
 - `about.html`, `contact.html` (inquiry form), `404.html`
 

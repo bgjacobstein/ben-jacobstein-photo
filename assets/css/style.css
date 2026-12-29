@@ -128,17 +128,20 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
 .section-head h2 { margin: 0; }
 
-/* contact-sheet strip: three frames with film-rebate edge print */
-.strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.6rem, 1.5vw, 1.1rem); }
-.frame { text-decoration: none; display: block; background: #15171a; padding: .7rem .7rem 0; }
+/* contact-sheet strip: two wide frames over three tall ones, with film-rebate edge print */
+.strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(.6rem, 1.5vw, 1.1rem); }
+.frame { grid-column: span 2; text-decoration: none; display: block; background: #15171a; padding: .7rem .7rem 0; }
 .frame img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; transition: filter .25s; }
+.frame:nth-child(-n+2) { grid-column: span 3; }
+.frame:nth-child(-n+2) img { aspect-ratio: 3 / 2; }
+.frame img[src$="cover-news.jpg"] { object-position: 50% 12%; }
 .frame:hover img, .frame:focus-visible img { filter: brightness(1.12); }
 .rebate {
-  display: flex; justify-content: space-between; align-items: baseline;
+  display: flex; justify-content: space-between; align-items: baseline; gap: .2rem .8rem; text-align: right;
   padding: .55rem .1rem .7rem; color: var(--amber); font-size: var(--s-1); letter-spacing: .04em;
 }
 .rebate strong { font-family: var(--display); font-weight: 800; font-size: var(--s2); color: var(--bone); letter-spacing: .01em; }
-@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame img { aspect-ratio: 3 / 2; } .frame img[src$="cover-portraits.jpg"] { object-position: 50% 20%; } }
+@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame, .frame:nth-child(-n+2) { grid-column: auto; } .frame img { aspect-ratio: 3 / 2; } .frame img[src$="cover-weddings.jpg"] { object-position: 50% 25%; } .frame img[src$="cover-portraits.jpg"] { object-position: 50% 20%; } }
 
 /* credential band */
 .credential { background: var(--slate); }
@@ -170,6 +173,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .gallery button:hover img { filter: brightness(1.1); }
 .gallery-cta { border-top: 1px solid var(--slate); padding-block: 3rem 5rem; display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
 .gallery-cta p { margin: 0; font-size: var(--s1); }
+.gallery-cta .actions { margin-top: 0; }
 
 /* lightbox */
 .lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(20,22,25,.97); display: none; place-items: center; }
@@ -178,7 +182,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .lightbox img { max-width: 92vw; max-height: 80vh; object-fit: contain; margin: auto; }
 .lightbox figcaption { color: var(--ash); font-size: .95rem; text-align: center; }
 .lb-btn {
-  position: absolute; background: none; border: 1px solid rgba(236,232,225,.35); color: var(--bone);
+  position: absolute; background: rgba(20,22,25,.7); border: 1px solid rgba(236,232,225,.35); color: var(--bone);
   font: inherit; width: 3rem; height: 3rem; border-radius: 50%; cursor: pointer; font-size: 1.3rem; line-height: 1;
 }
 .lb-btn:hover { border-color: var(--amber); color: var(--amber); }
