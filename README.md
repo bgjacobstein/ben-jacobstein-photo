@@ -12,7 +12,7 @@ Static portfolio site: plain HTML, CSS and a little JavaScript, no build step. I
 1. **Your email:** open `assets/js/site.js` and set `CONTACT_EMAIL` on line 2. Every email link and the contact form use it.
 2. **Photos:** replace the placeholder JPEGs and keep the same file names, or add new ones and list them in `assets/js/photos.js`.
    - Galleries: `assets/img/sports/`, `assets/img/portraits/`, `assets/img/events/`
-   - Home and about images: `assets/img/site/hero.jpg` (landscape, about 2400px wide), `cover-sports.jpg`, `cover-portraits.jpg`, `cover-events.jpg` (portrait 4:5), `about.jpg` (a photo of you, portrait 4:5)
+   - Home and about images: `assets/img/site/hero.jpg` (landscape, about 2400px wide), `cover-sports.jpg`, `cover-news.jpg` (landscape 3:2), `cover-portraits.jpg`, `cover-weddings.jpg`, `cover-events.jpg` (portrait 4:5), `about.jpg` (a photo of you, portrait 4:5)
    - Export at about 2000px on the long edge, JPEG quality around 80, so pages load fast on phones.
    - Fill in each photo's `alt` text in `photos.js`. It helps Google Images send people to your site.
 3. **Prices (optional):** in `services.html`, change "Rates on request" to something like "From $150".

@@ -134,14 +134,13 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .frame img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; transition: filter .25s; }
 .frame:nth-child(-n+2) { grid-column: span 3; }
 .frame:nth-child(-n+2) img { aspect-ratio: 3 / 2; }
-.frame img[src$="cover-news.jpg"] { object-position: 50% 12%; }
 .frame:hover img, .frame:focus-visible img { filter: brightness(1.12); }
 .rebate {
   display: flex; justify-content: space-between; align-items: baseline; gap: .2rem .8rem; text-align: right;
   padding: .55rem .1rem .7rem; color: var(--amber); font-size: var(--s-1); letter-spacing: .04em;
 }
 .rebate strong { font-family: var(--display); font-weight: 800; font-size: var(--s2); color: var(--bone); letter-spacing: .01em; }
-@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame, .frame:nth-child(-n+2) { grid-column: auto; } .frame img { aspect-ratio: 3 / 2; } .frame img[src$="cover-weddings.jpg"] { object-position: 50% 25%; } .frame img[src$="cover-portraits.jpg"] { object-position: 50% 20%; } }
+@media (max-width: 44rem) { .strip { grid-template-columns: 1fr; } .frame, .frame:nth-child(-n+2) { grid-column: auto; } .frame img { aspect-ratio: 3 / 2; } .frame img[src$="cover-weddings.jpg"] { object-position: 50% 4%; } .frame img[src$="cover-portraits.jpg"] { object-position: 50% 20%; } }
 
 /* credential band */
 .credential { background: var(--slate); }
