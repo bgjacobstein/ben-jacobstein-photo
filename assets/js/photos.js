@@ -49,13 +49,14 @@ window.PHOTOS = {
     { src: "assets/img/portraits/18.jpg", alt: "Black and white film portrait of a person with long blonde braids standing in the woods", caption: "Large format film portrait, 2026" }
   ],
   weddings: [
-    { src: "assets/img/weddings/01.jpg", alt: "Bride and groom stand face to face beneath her lace veil", caption: "Wedding, 2026" },
+    { src: "assets/img/weddings/17.jpg", alt: "Laughing bride spreads her lace veil wide with both arms on a sunlit lawn", caption: "Wedding, 2026" },
     { src: "assets/img/weddings/02.jpg", alt: "Bride and groom laugh as they walk hand in hand across a lawn beside a lake", caption: "Wedding, 2026" },
-    { src: "assets/img/weddings/04.jpg", alt: "Groom dips the bride as she kicks up one heel under tall trees", caption: "Wedding, 2026" },
     { src: "assets/img/weddings/05.jpg", alt: "Black and white photo of newlyweds kissing in a dip as guests cheer around them", caption: "Wedding, 2026" },
+    { src: "assets/img/weddings/01.jpg", alt: "Bride and groom stand face to face beneath her lace veil", caption: "Wedding, 2026" },
+    { src: "assets/img/weddings/18.jpg", alt: "Black and white photo of a bride and her father in a tight embrace", caption: "Wedding, 2026" },
+    { src: "assets/img/weddings/04.jpg", alt: "Groom dips the bride as she kicks up one heel under tall trees", caption: "Wedding, 2026" },
     { src: "assets/img/weddings/07.jpg", alt: "Bride in a white robe smiles out the window with a mug in both hands", caption: "Wedding, 2026" },
-    { src: "assets/img/weddings/09.jpg", alt: "Black and white photo of a smiling man embracing a bride in her veil", caption: "Wedding, 2026" },
-    { src: "assets/img/weddings/10.jpg", alt: "Bride and groom lean together behind her bouquet against a dark background", caption: "Wedding, 2026" },
+    { src: "assets/img/weddings/19.jpg", alt: "Close view of a couple's joined hands and her diamond ring", caption: "Wedding, 2026" },
     { src: "assets/img/weddings/13.jpg", alt: "Man on one knee holds a woman's hand as she covers her mouth in surprise", caption: "Engagement, 2025" },
     { src: "assets/img/weddings/16.jpg", alt: "Couple dressed in black sit on garden rocks under pink blossoms", caption: "Engagement, 2025" },
     { src: "assets/img/weddings/15.jpg", alt: "Close view of an engagement ring on a hand resting on a dark jacket", caption: "Engagement, 2025" }
